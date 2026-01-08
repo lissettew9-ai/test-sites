@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer - LissLovesYou</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+.volunteer-hero {
+    background: linear-gradient(135deg, rgba(163,224,255,0.15) 0%, rgba(255,235,137,0.1) 100%);
+    padding: 6rem 0 4rem;
+}
+.volunteer-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+.volunteer-hero p {
+    font-size: 1.2rem;
+    max-width: 900px;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+.highlight-text {
+    font-weight: 700;
+    color: var(--pink);
+    font-size: 1.3rem;
+    margin-top: 1rem;
+}
+.opportunities-section {
+    padding: 5rem 0;
+}
+.opportunities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+.opportunity-box {
+    background: white;
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    border: 2px solid transparent;
+    transition: all 0.3s;
+    text-align: center;
+}
+.opportunity-box:hover {
+    transform: translateY(-8px);
+    border-color: var(--pink);
+    box-shadow: 0 16px 48px rgba(0,0,0,0.12);
+}
+.opportunity-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.pink-bg { background: linear-gradient(135deg, var(--pink), #ff4581); }
+.blue-bg { background: linear-gradient(135deg, var(--light-blue), #7dc4ff); }
+.yellow-bg { background: linear-gradient(135deg, var(--yellow), #ffd966); }
+.opportunity-box h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+.opportunity-box p {
+    color: var(--text-light);
+    font-size: 1.05rem;
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="LissLovesYou Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Homepage</a></li>
+                <li><a href="volunteer.html" class="nav-link active">Volunteer</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="donate.html" class="nav-link">Donate</a></li>
+            </ul>
+            <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-5524" target="_blank" class="donate-btn">Donate</a>
+        </div>
+    </nav>
+
+    <section class="volunteer-hero">
+        <div class="container">
+            <h1>Join Us Today</h1>
+            <p>At LissLovesYou, we believe every person has something meaningful to offer. Every skill, lived experience, and act of kindness can help a child feel supported, welcomed, and valued as they begin a new life in the United States.</p>
+            <p class="highlight-text">We invite you to become part of our community of care.</p>
+        </div>
+    </section>
+
+    <section class="opportunities-section">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Ways to Get Involved</h2>
+            <div class="opportunities-grid">
+                <div class="opportunity-box">
+                    <div class="opportunity-icon pink-bg">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Cultural Adjustment</h3>
+                    <p>Help newcomers navigate their new environment.</p>
+                </div>
+                <div class="opportunity-box">
+                    <div class="opportunity-icon blue-bg">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Mentorship</h3>
+                    <p>Guide and support young people one-on-one.</p>
+                </div>
+                <div class="opportunity-box">
+                    <div class="opportunity-icon yellow-bg">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                    </div>
+                    <h3>Professional Skills</h3>
+                    <p>Offer your expertise to strengthen our mission.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="contact.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 18px 40px;">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 class="footer-title">Liss<span class="loves-you">LovesYou</span> Inc.</h3>
+                    <p style="color: rgba(255,255,255,0.8);">Supporting children migrating from disadvantaged countries into the United States with safety, education, and love.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.5rem;"><a href="index.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Homepage</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="volunteer.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Volunteer</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="contact.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Contact</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="donate.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Donate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Newsletter</h4>
+                    <p style="color: rgba(255,255,255,0.8);">Join our community of care.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p style="color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 1rem;">A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE 1-800-435-7352 OR FDACS.GOV. REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE</p>
+                <p class="footer-copyright">Copyright © 2026 LissLovesYou Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

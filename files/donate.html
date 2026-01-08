@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - LissLovesYou</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+.donate-hero {
+    background: linear-gradient(135deg, rgba(255,105,155,0.1) 0%, rgba(255,235,137,0.1) 100%);
+    padding: 6rem 0 4rem;
+    text-align: center;
+}
+.donate-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+}
+.donate-hero .highlight {
+    color: var(--pink);
+}
+.donate-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    padding: 5rem 0;
+    align-items: center;
+}
+.donate-content p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+}
+.tax-notice {
+    background: var(--yellow);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 3px solid rgba(255,235,137,0.5);
+    margin: 2rem 0;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+.donate-image-box {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+    border: 4px solid var(--pink);
+}
+.donate-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.impact-boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2.5rem;
+    padding: 4rem 0;
+}
+.impact-box {
+    background: white;
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    border-left: 5px solid var(--pink);
+    transition: all 0.3s;
+}
+.impact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 48px rgba(0,0,0,0.12);
+}
+.impact-box h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+.impact-box p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="LissLovesYou Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Homepage</a></li>
+                <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="donate.html" class="nav-link active">Donate</a></li>
+            </ul>
+            <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-5524" target="_blank" class="donate-btn">Donate</a>
+        </div>
+    </nav>
+
+    <section class="donate-hero">
+        <div class="container">
+            <h1>Your kindness can change a <span class="highlight">child's life.</span></h1>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="donate-grid">
+                <div class="donate-content">
+                    <p>Every contribution, big or small, helps transform the lives of children arriving in the United States from challenging circumstances.</p>
+                    
+                    <p>Your support strengthens their journey toward safe housing, quality education, accessible healthcare, and a warm, confident start as they adjust to a new culture and community.</p>
+                    
+                    <div class="tax-notice">
+                        💰 Donations and gifts are tax-deductible per IRS regulations.
+                    </div>
+                    
+                    <p>LissLovesYou is a humble, heart-driven organization. We are very grateful for your generosity.</p>
+                    
+                    <div style="margin-top: 2.5rem;">
+                        <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-5524" target="_blank" class="btn btn-primary" style="font-size: 1.2rem; padding: 20px 45px;">Donate</a>
+                    </div>
+                </div>
+                <div class="donate-image-box">
+                    <img src="hands-image.jpg" alt="Children hands together">
+                </div>
+            </div>
+
+            <div class="impact-boxes">
+                <div class="impact-box">
+                    <h3>Safety & Housing</h3>
+                    <p>Providing secure environments for children in transition.</p>
+                </div>
+                <div class="impact-box">
+                    <h3>Hope & Opportunity</h3>
+                    <p>Fueling essential services that empower young newcomers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 class="footer-title">Liss<span class="loves-you">LovesYou</span> Inc.</h3>
+                    <p style="color: rgba(255,255,255,0.8);">Supporting children migrating from disadvantaged countries into the United States with safety, education, and love.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.5rem;"><a href="index.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Homepage</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="volunteer.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Volunteer</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="contact.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Contact</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="donate.html" style="color: rgba(255,255,255,0.8); text-decoration: none;">Donate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Newsletter</h4>
+                    <p style="color: rgba(255,255,255,0.8);">Join our community of care.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p style="color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 1rem;">A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE 1-800-435-7352 OR FDACS.GOV. REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE</p>
+                <p class="footer-copyright">Copyright © 2026 LissLovesYou Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
